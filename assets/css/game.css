@@ -11,6 +11,7 @@
 /* game-sec */
 .game-sec {
     position: relative;
+    overflow: hidden;
 }
 
 .game-title {
