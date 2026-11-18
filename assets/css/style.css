@@ -236,13 +236,14 @@
     display: block;
     border-radius: 20px;
     background-color: var(--main-color);
-    width: 100%;
+    max-width: 456px;
     border-radius: 20px;
 }
 
 .news-slide a img {
     display: block;
     width: 100%;
+    min-height: 250px;
     object-fit: cover;
     border-radius: 20px 20px 0 0;
 }
@@ -262,5 +263,5 @@
     font-size: 25px;
     font-weight: bold;
     color: var(--white-color);
-    padding: 0px 20px 86px;
+    padding: 0px 20px 30px;
 }
