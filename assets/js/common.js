@@ -23,6 +23,11 @@ $(function(){
         $('.mo-nav').removeClass('is-open')
     });
 
+    // main-notice
+    $('.popup-close').on('click', function(){
+        $('.main-notice-wrap').hide();
+    })
+
     // popup
     $('.trans-option li, .translation-mo > a').on('click', function(){
         $('.header-popup').show();

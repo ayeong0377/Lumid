@@ -239,6 +239,48 @@ button {
     display: inline-block;
 }
 
+/* main-notice */
+.main-notice-wrap {
+    background-color: rgba(0, 0, 0, 0.5);
+    position: fixed;
+    z-index: 1200;
+    width: 100%;
+    height: 100%;
+    padding: 0 20px;
+}
+
+.main-notice {
+    width: 400px;
+    height: 200px;
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: var(--white-color);
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.main-notice > p {
+    font-size: 20px;
+    padding: 45px 0;
+    text-align: center;
+}
+
+.close-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+    border-bottom: solid 1px var(--Font-Color);
+}
+
+.close-wrap p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
 /* popup */
 .header-popup {
     width: 400px;
@@ -267,12 +309,12 @@ button {
 }
 
 .notice-wrap p {
-    font-size: 25px;
+    font-size: 20px;
     font-weight: bold;
 }
 
 .header-popup > p {
-    font-size: 18px;
+    font-size: 20px;
     text-align: center;
     margin-top: 45px;
 }
@@ -648,6 +690,22 @@ button {
         display: block;
     }
 
+    /* main-notice */
+    .main-notice {
+        width: 300px;
+        height: 180px;
+        padding: 15px;
+    }
+
+    .main-notice > p {
+        font-size: 18px;
+    }
+
+    .close-wrap p {
+        font-size: 18px;
+    }
+ 
+
     /* popup */
     .header-popup {
         width: 300px;
@@ -655,11 +713,11 @@ button {
     }
 
     .notice-wrap p {
-        font-size: 20px;
+        font-size: 18px;
     }
 
     .header-popup > p {
-        font-size: 15px;
+        font-size: 18px;
     }
 
     /* btn */
@@ -719,7 +777,30 @@ button {
     }
 }
 
-@media(max-width:414px){
+@media(max-width:415px){
+    /* main-notice */
+    .main-notice {
+        width: 100%;
+        max-width: 250px;
+        height: 160px;
+    }
+
+    .main-notice > p {
+        font-size: 15px;
+    }
+
+    .close-wrap {
+        padding-bottom: 5px;
+    }
+
+    .close-wrap p {
+        font-size: 15px;
+    }
+
+    .main-notice > p {
+        padding: 40px 0;
+    }   
+
     /* popup */
     .header-popup {
         width: 100%;
@@ -762,6 +843,4 @@ button {
     .footer-text {
         font-size: 15px;
     }
-
-
 }
